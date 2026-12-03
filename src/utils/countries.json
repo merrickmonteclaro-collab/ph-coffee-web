@@ -1,0 +1,132 @@
+{
+  "default": "PH",
+  "countries": [
+    {
+      "code": "PH",
+      "label": "Philippines",
+      "flag": "🇵🇭",
+      "utcOffset": 8,
+      "center": {
+        "lat": 14.5995,
+        "lng": 120.9842
+      },
+      "adminView": {
+        "lat": 12.8797,
+        "lng": 121.774,
+        "zoom": 6
+      },
+      "boxes": [
+        {
+          "minLat": 4.5,
+          "maxLat": 21,
+          "minLng": 116,
+          "maxLng": 127
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "label": "Singapore",
+      "flag": "🇸🇬",
+      "utcOffset": 8,
+      "center": {
+        "lat": 1.3521,
+        "lng": 103.8198
+      },
+      "adminView": {
+        "lat": 1.3521,
+        "lng": 103.8198,
+        "zoom": 11
+      },
+      "boxes": [
+        {
+          "minLat": 1.1,
+          "maxLat": 1.5,
+          "minLng": 103.5,
+          "maxLng": 104.1
+        }
+      ]
+    },
+    {
+      "code": "HK",
+      "label": "Hong Kong",
+      "flag": "🇭🇰",
+      "utcOffset": 8,
+      "center": {
+        "lat": 22.3193,
+        "lng": 114.1694
+      },
+      "adminView": {
+        "lat": 22.3193,
+        "lng": 114.1694,
+        "zoom": 11
+      },
+      "boxes": [
+        {
+          "minLat": 22.1,
+          "maxLat": 22.6,
+          "minLng": 113.8,
+          "maxLng": 114.5
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "label": "Taiwan",
+      "flag": "🇹🇼",
+      "utcOffset": 8,
+      "center": {
+        "lat": 23.6978,
+        "lng": 120.9605
+      },
+      "adminView": {
+        "lat": 23.6978,
+        "lng": 120.9605,
+        "zoom": 7
+      },
+      "boxes": [
+        {
+          "minLat": 21.8,
+          "maxLat": 25.4,
+          "minLng": 119.3,
+          "maxLng": 122.1
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "label": "Japan",
+      "flag": "🇯🇵",
+      "utcOffset": 9,
+      "center": {
+        "lat": 35.6762,
+        "lng": 139.6503
+      },
+      "adminView": {
+        "lat": 36.2048,
+        "lng": 138.2529,
+        "zoom": 5
+      },
+      "boxes": [
+        {
+          "minLat": 30,
+          "maxLat": 41.6,
+          "minLng": 129.5,
+          "maxLng": 142.2
+        },
+        {
+          "minLat": 41.3,
+          "maxLat": 45.7,
+          "minLng": 139.3,
+          "maxLng": 146
+        },
+        {
+          "minLat": 24,
+          "maxLat": 30,
+          "minLng": 122.9,
+          "maxLng": 131.5
+        }
+      ]
+    }
+  ]
+}
