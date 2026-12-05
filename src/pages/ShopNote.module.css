@@ -1,0 +1,49 @@
+/* Minimal direction. Colors come from the global tokens in index.css. */
+.wrap { margin-top: 28px; font-family: 'DM Sans', sans-serif; color: var(--ink); }
+/* same look as the other section titles on the shop page */
+.title { margin: 0 0 10px; font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
+
+/* notebook lines, matching the mobile notes screen */
+.input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 2px;
+  border: none;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background-color: transparent;
+  background-image: repeating-linear-gradient(transparent, transparent 27px, var(--line) 27px, var(--line) 28px);
+  background-attachment: local;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 28px;
+  resize: vertical;
+  outline: none;
+}
+.input::placeholder { color: var(--muted); }
+.input:disabled { opacity: 0.6; }
+
+.hint { margin-top: 8px; font-size: 13px; line-height: 1.5; color: var(--muted); }
+.error { margin-top: 8px; font-size: 13px; color: var(--error, #b3261e); }
+
+.actions { display: flex; align-items: center; gap: 16px; margin-top: 14px; }
+.save {
+  height: 44px;
+  padding: 0 24px;
+  border: none;
+  border-radius: 22px;
+  background: var(--accent);
+  color: var(--paper);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.save:hover:not(:disabled) { opacity: 0.9; }
+.save:disabled { opacity: 0.4; cursor: default; }
+.delete { padding: 0; border: none; background: none; color: var(--muted); font-family: inherit; font-size: 14px; cursor: pointer; }
+.delete:hover:not(:disabled) { color: var(--ink); }
+.delete:disabled { opacity: 0.4; cursor: default; }
+.link { padding: 0; border: none; background: none; color: var(--accent); font-family: inherit; font-size: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }

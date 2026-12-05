@@ -3,6 +3,7 @@ import { useParams, useNavigate } from 'react-router-dom'
 import { API_URL } from '../utils/config'
 import { getToken, authFetch } from '../utils/auth'
 import AmenityIcon from '../components/AmenityIcon'
+import ShopNote from './ShopNote'
 import { getCountryInfo } from '../utils/countries'
 import styles from './ShopPage.module.css'
 
@@ -286,6 +287,9 @@ export default function ShopPage() {
             </div>
           </div>
         )}
+
+        {/* Private note, shown only when logged in like the other personal buttons. */}
+        {getToken() && <ShopNote shopId={shop.id} />}
 
         {mapsUrl && (
           <a href={mapsUrl} target="_blank" rel="noopener noreferrer" className={styles.mapsBtn}>Open in Google Maps</a>
